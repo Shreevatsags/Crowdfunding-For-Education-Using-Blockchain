@@ -1,0 +1,4 @@
+project_id = "your ID"
+
+SUPABASE_URL = "you superbase url
+SUPABASE_PUBLISHABLE_KEY = "your superbase Key"
